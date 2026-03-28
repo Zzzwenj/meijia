@@ -1,0 +1,46 @@
+{
+  "functions": [
+    {
+      "name": "cleanupOldData",
+      "timeout": 60,
+      "memorySize": 256,
+      "runtime": "Nodejs12.16",
+      "handler": "index.main"
+    },
+    {
+      "name": "testCleanup",
+      "timeout": 60,
+      "memorySize": 256,
+      "runtime": "Nodejs12.16",
+      "handler": "index.main"
+    },
+    {
+      "name": "getUserInfo",
+      "timeout": 60,
+      "memorySize": 256,
+      "runtime": "Nodejs12.16",
+      "handler": "index.main"
+    },
+    {
+      "name": "sendNotification",
+      "timeout": 60,
+      "memorySize": 256,
+      "runtime": "Nodejs12.16",
+      "handler": "index.main"
+    },
+    {
+      "name": "initDatabase",
+      "timeout": 60,
+      "memorySize": 256,
+      "runtime": "Nodejs12.16",
+      "handler": "index.main"
+    },
+    {
+      "name": "initCollections",
+      "timeout": 60,
+      "memorySize": 256,
+      "runtime": "Nodejs12.16",
+      "handler": "index.main"
+    }
+  ]
+}

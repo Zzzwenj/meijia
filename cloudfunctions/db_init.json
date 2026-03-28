@@ -1,0 +1,150 @@
+{
+  "collections": [
+    {
+      "name": "tickets",
+      "description": "排队票据",
+      "indexes": [
+        {
+          "name": "userId_status",
+          "unique": false,
+          "fields": [
+            { "name": "userId", "direction": "asc" },
+            { "name": "status", "direction": "asc" }
+          ]
+        },
+        {
+          "name": "status_timestamp",
+          "unique": false,
+          "fields": [
+            { "name": "status", "direction": "asc" },
+            { "name": "timestamp", "direction": "asc" }
+          ]
+        },
+        {
+          "name": "storeId_timestamp",
+          "unique": false,
+          "fields": [
+            { "name": "storeId", "direction": "asc" },
+            { "name": "timestamp", "direction": "desc" }
+          ]
+        },
+        {
+          "name": "storeId_status",
+          "unique": false,
+          "fields": [
+            { "name": "storeId", "direction": "asc" },
+            { "name": "status", "direction": "asc" }
+          ]
+        },
+        {
+          "name": "overdueTime",
+          "unique": false,
+          "fields": [
+            { "name": "overdueTime", "direction": "desc" }
+          ]
+        },
+        {
+          "name": "completeTime",
+          "unique": false,
+          "fields": [
+            { "name": "completeTime", "direction": "desc" }
+          ]
+        },
+        {
+          "name": "storeId_status_timestamp",
+          "unique": false,
+          "fields": [
+            { "name": "storeId", "direction": "asc" },
+            { "name": "status", "direction": "asc" },
+            { "name": "timestamp", "direction": "desc" }
+          ]
+        },
+        {
+          "name": "expireAt",
+          "unique": false,
+          "fields": [
+            { "name": "expireAt", "direction": "asc" }
+          ]
+        },
+        {
+          "name": "storeId_id",
+          "unique": true,
+          "fields": [
+            { "name": "storeId", "direction": "asc" },
+            { "name": "id", "direction": "asc" }
+          ]
+        }
+      ],
+      "permissions": {
+        "read": true,
+        "write": true
+      }
+    },
+    {
+      "name": "stores",
+      "description": "门店信息",
+      "indexes": [
+        {
+          "name": "name",
+          "unique": true,
+          "fields": [
+            { "name": "name", "direction": "asc" }
+          ]
+        }
+      ],
+      "permissions": {
+        "read": true,
+        "write": false
+      }
+    },
+    {
+      "name": "users",
+      "description": "用户信息",
+      "indexes": [
+        {
+          "name": "openid",
+          "unique": true,
+          "fields": [
+            { "name": "openid", "direction": "asc" }
+          ]
+        }
+      ],
+      "permissions": {
+        "read": "doc._openid == auth.openid",
+        "write": "doc._openid == auth.openid"
+      }
+    },
+    {
+      "name": "services",
+      "description": "服务配置",
+      "permissions": {
+        "read": true,
+        "write": false
+      }
+    },
+    {
+      "name": "admins",
+      "description": "管理员信息",
+      "indexes": [
+        {
+          "name": "openid",
+          "unique": true,
+          "fields": [
+            { "name": "openid", "direction": "asc" }
+          ]
+        },
+        {
+          "name": "role",
+          "unique": false,
+          "fields": [
+            { "name": "role", "direction": "asc" }
+          ]
+        }
+      ],
+      "permissions": {
+        "read": "doc._openid == auth.openid && doc.isActive == true",
+        "write": "doc._openid == auth.openid && doc.role == 'super_admin' && doc.isActive == true"
+      }
+    }
+  ]
+}

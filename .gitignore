@@ -1,0 +1,9 @@
+node_modules/
+unpackage/dist/
+
+# Local IDE / OS files
+.DS_Store
+Thumbs.db
+
+# WeChat DevTools private config
+project.private.config.json

@@ -1,0 +1,30 @@
+/* uni.scss - UniApp 全局样式变量 */
+
+/* 颜色变量 */
+$uni-color-primary: #FF69B4;
+$uni-color-success: #52C41A;
+$uni-color-warning: #FAAD14;
+$uni-color-error: #FF4D4F;
+
+$uni-bg-color: #F8F8F8;
+$uni-text-color: #333;
+$uni-text-color-grey: #999;
+
+/* 边框颜色 */
+$uni-border-color: #F0F0F0;
+
+/* 字体大小 */
+$uni-font-size-sm: 24rpx;
+$uni-font-size-base: 28rpx;
+$uni-font-size-lg: 32rpx;
+
+/* 间距 */
+$uni-spacing-sm: 16rpx;
+$uni-spacing-base: 32rpx;
+$uni-spacing-lg: 48rpx;
+
+/* 圆角 */
+$uni-border-radius-sm: 8rpx;
+$uni-border-radius-base: 16rpx;
+$uni-border-radius-lg: 24rpx;
+$uni-border-radius-circle: 50%;

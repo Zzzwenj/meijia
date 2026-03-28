@@ -1,0 +1,89 @@
+{
+  "collections": [
+    {
+      "name": "tickets",
+      "permission": {
+        "read": true,
+        "write": true
+      },
+      "data": []
+    },
+    {
+      "name": "stores",
+      "permission": {
+        "read": true,
+        "write": false
+      },
+      "data": [
+        {
+          "_id": "s1",
+          "name": "小花样 (市中心旗舰店)",
+          "address": "黄浦区南京东路888号",
+          "phone": "021-12345678",
+          "businessHours": "9:00-21:00",
+          "isActive": true
+        },
+        {
+          "_id": "s2",
+          "name": "小花样 (静安嘉里店)",
+          "address": "静安区南京西路1515号",
+          "phone": "021-87654321",
+          "businessHours": "9:00-21:00",
+          "isActive": true
+        },
+        {
+          "_id": "s3",
+          "name": "小花样 (徐家汇店)",
+          "address": "徐汇区虹桥路1号",
+          "phone": "021-13579246",
+          "businessHours": "9:00-21:00",
+          "isActive": true
+        },
+        {
+          "_id": "s4",
+          "name": "小花样 (五角场店)",
+          "address": "杨浦区淞沪路77号",
+          "phone": "021-24681357",
+          "businessHours": "9:00-21:00",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "permission": {
+        "read": "doc.openid == auth.openid || doc.owner == auth.uid",
+        "write": "doc.openid == auth.openid || doc.owner == auth.uid"
+      },
+      "data": []
+    },
+    {
+      "name": "services",
+      "permission": {
+        "read": true,
+        "write": false
+      },
+      "data": []
+    },
+    {
+      "name": "admins",
+      "permission": {
+        "read": "doc._openid == auth.openid && doc.isActive == true",
+        "write": "doc._openid == auth.openid && doc.role == 'super_admin' && doc.isActive == true"
+      },
+      "data": [
+        {
+          "_id": "admin_1",
+          "openid": "admin_openid_1",
+          "nickname": "超级管理员",
+          "avatarUrl": "",
+          "phone": "13800138000",
+          "role": "super_admin",
+          "storeId": "",
+          "permissions": ["call", "complete", "skip", "manage_store"],
+          "isActive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "服务",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/queue/index",
+      "style": {
+        "navigationBarTitleText": "排队",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/admin/index",
+      "style": {
+        "navigationBarTitleText": "管理后台",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/admin/management",
+      "style": {
+        "navigationBarTitleText": "管理后台",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/admin/queue-management",
+      "style": {
+        "navigationBarTitleText": "排队叫号",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/admin/service-management",
+      "style": {
+        "navigationBarTitleText": "套餐管理",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/admin/store-management",
+      "style": {
+        "navigationBarTitleText": "门店管理",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/admin/admin-management",
+      "style": {
+        "navigationBarTitleText": "管理员管理",
+        "enablePullDownRefresh": false
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FF69B4",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "position": "bottom",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "服务",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/queue/index",
+        "text": "排队",
+        "iconPath": "static/icons/queue.png",
+        "selectedIconPath": "static/icons/queue-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/icons/user.png",
+        "selectedIconPath": "static/icons/user-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "小花样美甲美睫",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F8F8F8"
+  }
+}

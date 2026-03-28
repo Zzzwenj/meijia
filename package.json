@@ -1,0 +1,10 @@
+{
+  "name": "xiao-hua-yang",
+  "version": "1.0.0",
+  "description": "小花样美甲美睫",
+  "dependencies": {
+    "@dcloudio/uni-ui": "^1.4.28",
+    "pinia": "^2.1.7"
+  },
+  "devDependencies": {}
+}
